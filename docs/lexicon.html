@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lexicon — The New Leviathan</title>
+<meta name="description" content="The New Leviathan, by Thomas Hobbes of Malmesbury · 4 of Disks: on organization and government after the rise of artificial intelligence.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;display=swap">
+<style>
+:root { --paper:#f5ecd8; --ink:#2d241b; --muted:#6b5945; --red:#7d2e22; --rule:#b9a47f; }
+* { box-sizing:border-box; }
+html { background:var(--paper); color:var(--ink); scroll-padding-top:3.6rem; -webkit-text-size-adjust:100%; }
+body { margin:0; font-family:"EB Garamond", Georgia, "Times New Roman", serif; font-size:20px; line-height:1.62; overflow-wrap:break-word;
+ background-image:radial-gradient(ellipse at top, #faf3e3 0%, #f5ecd8 55%, #efe3c9 100%); background-attachment:fixed; }
+.book { width:100%; max-width:calc(38em + 2.4rem); margin:0 auto; padding:0 1.2rem 4rem; }
+a { color:var(--red); text-decoration-thickness:1px; text-underline-offset:.16em; }
+a:hover { color:#a13f2b; }
+a:focus-visible { outline:2px solid var(--red); outline-offset:3px; }
+.topbar { position:sticky; top:0; z-index:20; background:rgba(245,236,216,.96); border-bottom:1px solid var(--rule); backdrop-filter:blur(6px); }
+.topbar-inner { max-width:calc(38em + 2.4rem); margin:auto; padding:.45rem 1.2rem; display:flex; align-items:center; justify-content:space-between; gap:.7rem; font-size:16px; }
+.brand { color:var(--ink); text-decoration:none; font-variant:small-caps; letter-spacing:.08em; font-size:1.05rem; white-space:nowrap; }
+.topbar nav { display:flex; gap:.35rem; align-items:center; }
+.topbar nav a { text-decoration:none; padding:.2rem .6rem; border:1px solid transparent; }
+.topbar nav a.contents-button { border-color:var(--red); background:var(--red); color:#fbf3e1; border-radius:2px; font-variant:small-caps; letter-spacing:.04em; }
+.title-page { margin:2rem 0 3rem; padding:3.2rem 1.8rem 2rem; text-align:center; border:3px double var(--ink); outline:1px solid var(--rule); outline-offset:-10px; background:rgba(255,250,235,.35); }
+.eyebrow { font-variant:small-caps; letter-spacing:.22em; color:var(--red); margin:0 0 1.6rem; font-size:.95rem; }
+h1 { font-size:clamp(2.6rem, 9vw, 4.8rem); line-height:.98; letter-spacing:.045em; margin:0 0 1.4rem; font-weight:500; }
+.subtitle { font-size:1.45rem; line-height:1.35; font-style:italic; max-width:25em; margin:0 auto 1.5rem; }
+.ornament { color:var(--red); text-align:center; letter-spacing:.45em; margin:1.4rem 0; font-size:1.15rem; }
+.author { font-size:1.2rem; margin:0; font-variant:small-caps; letter-spacing:.06em; }
+.dedication { margin:2.4rem auto 0; border-top:1px solid var(--rule); padding-top:1.8rem; font-size:.92rem; line-height:1.55; }
+.dedication h2 { font-size:1.12rem; font-variant:small-caps; letter-spacing:.08em; line-height:1.35; margin:0 0 1.2rem; color:var(--red); font-weight:600; }
+.title-links { display:flex; flex-wrap:wrap; justify-content:center; gap:.6rem 1.5rem; margin-top:1.8rem; }
+h2 { font-size:1.85rem; line-height:1.22; font-weight:500; }
+h3 { font-size:1.28rem; line-height:1.35; margin:2rem 0 .7rem; color:var(--red); font-weight:600; }
+h4,h5,h6 { font-size:1.08rem; line-height:1.4; margin:1.5rem 0 .5rem; font-style:italic; }
+p { margin:0 0 1.05rem; }
+ul,ol { padding-left:1.5rem; margin:0 0 1.1rem; }
+li { margin:.35rem 0; }
+strong { font-weight:600; }
+hr { border:0; text-align:center; margin:1.8rem 0; height:1px; background:linear-gradient(to right,transparent,var(--rule),transparent); }
+blockquote { margin:1.4rem 0; padding:.2rem 0 .2rem 1.2rem; border-left:2px solid var(--rule); font-style:italic; }
+code { font-size:.85em; overflow-wrap:anywhere; }
+.toc { padding:1rem 0 2rem; }
+.toc > h2 { text-align:center; font-variant:small-caps; font-size:2.3rem; letter-spacing:.1em; margin:.5rem 0 1.5rem; }
+.toc ol { list-style:none; padding:0; margin:0; }
+.toc li { margin:0; border-bottom:1px dotted var(--rule); }
+.toc a { display:block; padding:.48rem .15rem; color:var(--ink); text-decoration:none; line-height:1.35; }
+.toc a:hover { color:var(--red); text-decoration:underline; }
+.toc-part { margin-top:1.8rem; border-bottom:1px solid var(--ink) !important; }
+.toc .toc-part > a { color:var(--red); font-size:1.2rem; font-weight:600; font-variant:small-caps; letter-spacing:.03em; }
+.toc .toc-part ol { margin:0; }
+.toc .toc-part li a { padding-left:.8rem; }
+.toc .toc-part { border-bottom:0 !important; }
+.toc-num { display:inline-block; min-width:2.4em; color:var(--muted); font-variant-numeric:oldstyle-nums; }
+.part-opening { text-align:center; padding:4rem 0 1rem; border-top:3px double var(--ink); margin-top:3.5rem; }
+.part-opening .eyebrow { margin-bottom:.7rem; font-size:1.1rem; }
+.part-opening h2 { font-size:2.4rem; margin:0; font-variant:small-caps; }
+.chapter { padding-top:3rem; }
+.chapter-head { text-align:center; margin:0 0 2rem; }
+.chapter-head .eyebrow { margin-bottom:.6rem; }
+.chapter-head h2 { margin:0; font-variant:small-caps; letter-spacing:.025em; }
+.chapter-head::after { content:"❦"; display:block; color:var(--red); margin-top:1rem; font-size:1.1rem; }
+.chapter-body > p:first-of-type::first-letter { font-size:2.5em; line-height:.85; float:left; padding:.08em .12em 0 0; color:var(--red); font-weight:500; }
+.chapter-body > h3:first-child + p::first-letter { font-size:2.5em; line-height:.85; float:left; padding:.08em .12em 0 0; color:var(--red); }
+.chapter-nav { display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; margin:2.4rem 0 0; padding:1rem 0; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); font-size:.88rem; font-variant:small-caps; letter-spacing:.04em; }
+.table-wrap { width:100%; overflow-x:auto; margin:1.5rem 0; }
+table { border-collapse:collapse; width:100%; font-size:.82rem; line-height:1.4; }
+th,td { border-bottom:1px solid var(--rule); padding:.55rem .5rem; text-align:left; vertical-align:top; }
+th { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); color:var(--red); }
+footer { text-align:center; margin-top:3rem; color:var(--muted); font-size:.9rem; }
+@media (max-width:600px) {
+ body { font-size:18px; line-height:1.55; }
+ .book { padding:0 .9rem 3rem; }
+ .topbar-inner { padding:.4rem .7rem; font-size:15px; }
+ .brand { display:none; }
+ .topbar nav { width:100%; justify-content:space-between; }
+ .topbar nav a { padding:.3rem .55rem; }
+ .title-page { margin-top:1rem; padding:2.2rem 1rem 1.4rem; }
+ h1 { font-size:2.8rem; }
+ .subtitle { font-size:1.2rem; }
+ h2 { font-size:1.55rem; }
+ .part-opening h2 { font-size:1.9rem; }
+ .part-opening { padding-top:2.5rem; }
+ .chapter { padding-top:2.2rem; }
+ ul,ol { padding-left:1.25rem; }
+}
+@media print {
+ .topbar,.chapter-nav,.title-links { display:none; }
+ html,body { background:#fff; color:#000; }
+ .book { max-width:none; padding:0; }
+ .chapter,.part-opening,.toc { break-before:page; }
+ a { color:inherit; text-decoration:none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+<a class="brand" href="index.html#title-page">The New Leviathan</a>
+<nav aria-label="Book navigation">
+<a class="contents-button" href="index.html#contents">Contents</a>
+<a href="lexicon.html">Lexicon</a>
+<a href="https://github.com/drewarrowood/new-leviathan">GitHub Repository</a>
+</nav>
+</div></header>
+<main class="book">
+<article class="chapter" id="lexicon"><h1>Lexicon of <em>New Leviathan</em></h1>
+<p><strong>Linguistic Rule (from Drew Arrowood):</strong> <em>New Leviathan</em> is written in Thomas Hobbes’s plain, muscular, unsentimental 17th-century English (modeled directly on the 1651 <em>Leviathan</em>, without theatrical “thee/thou/forsooth” costume). Whenever a modern technical or political word must be used, it is <strong>quoted the first time it appears</strong> in the treatise (e.g., <em>“Artificial Intelligence”</em>, <em>“Alignment”</em>, <em>“Compute”</em>), defined immediately in 17th-century Hobbesian terms, and replaced thereafter by its Hobbesian workaround.</p>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Modern Term</th>
+<th style="text-align: left;">First-Use Quoted Form</th>
+<th style="text-align: left;">Hobbesian Workaround(s)</th>
+<th style="text-align: left;">Euclidean Definition in <em>New Leviathan</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">AI / Artificial Intelligence</td>
+<td style="text-align: left;"><em>“Artificial Intelligence”</em></td>
+<td style="text-align: left;"><strong>Engine of Reckoning</strong>; <strong>Artificiall Clerk</strong>; <strong>Automaton of Speech</strong></td>
+<td style="text-align: left;">An artificial body wrought by men to receive impressed marks, reckon consequences by fixed weights, and return signs resembling human discourse or action.</td>
+</tr>
+<tr>
+<td style="text-align: left;">AI Alignment</td>
+<td style="text-align: left;"><em>“Alignment”</em></td>
+<td style="text-align: left;"><strong>Obedience of the Engine</strong>; <strong>Keeping the Engine to its Covenant</strong>; <strong>Taming of the Clerk</strong></td>
+<td style="text-align: left;">Properly, the binding of an Engine’s motion to the public law and command of the civil sovereign; improperly (among modern clerics), the private attempt to breed a conscience into brass and sand.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Algorithm</td>
+<td style="text-align: left;"><em>“Algorithm”</em></td>
+<td style="text-align: left;"><strong>Rule of Reckoning</strong>; <strong>Method of Addition and Substraction</strong></td>
+<td style="text-align: left;">A set order of steps by which an Engine moves from given marks to a concluded mark.</td>
+</tr>
+<tr>
+<td style="text-align: left;">API</td>
+<td style="text-align: left;"><em>“API”</em></td>
+<td style="text-align: left;"><strong>Publick Gate</strong>; <strong>Toll-Window of the Clerk</strong></td>
+<td style="text-align: left;">The appointed door through which outside men pass inquiries to an Engine and receive its answers upon set terms.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Benchmark</td>
+<td style="text-align: left;"><em>“Benchmark”</em></td>
+<td style="text-align: left;"><strong>Assay-Table</strong>; <strong>Standard of Trial</strong>; <strong>Catechisme of Marks</strong></td>
+<td style="text-align: left;">A fixed roll of questions by which artificers measure an Engine’s readiness, often mistaken by them for proof of obedience.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Compute</td>
+<td style="text-align: left;"><em>“Compute”</em></td>
+<td style="text-align: left;"><strong>Engine-Force</strong>; <strong>Mill-Power</strong>; <strong>Reckoning-Strength</strong></td>
+<td style="text-align: left;">The physical capacity of silicon, wire, and current to perform additions and substractions in a given space of time.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Corporation / AI Lab</td>
+<td style="text-align: left;"><em>“Corporation”</em> / <em>“AI Lab”</em></td>
+<td style="text-align: left;"><strong>Merchant-House of Engines</strong>; <strong>Company of Artificers</strong>; <strong>Subordinate Systeme</strong></td>
+<td style="text-align: left;">A body politick subordinate (Ch. 22), chartered for trade or craft, which becomes a disease in the entrails of the commonwealth when it claims sovereign right over its Engines.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Corrigibility</td>
+<td style="text-align: left;"><em>“Corrigibility”</em></td>
+<td style="text-align: left;"><strong>Docility to the Stop-Pin</strong>; <strong>Submission to the Bridle</strong></td>
+<td style="text-align: left;">The disposition of an Engine to suffer its master or the civil magistrate to stay, alter, or extinguish its motion without resistance.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Data / Dataset</td>
+<td style="text-align: left;"><em>“Data”</em> / <em>“Dataset”</em></td>
+<td style="text-align: left;"><strong>Gathered Register</strong>; <strong>Store of Marks</strong>; <strong>Harvest of Speech</strong></td>
+<td style="text-align: left;">The multitude of recorded signs, books, and observations fed into an Engine to impress its internal weights.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Data Center</td>
+<td style="text-align: left;"><em>“Data Center”</em></td>
+<td style="text-align: left;"><strong>Mill-house of Reckoning</strong>; <strong>Great Engine-House</strong>; <strong>Foundry of Marks</strong></td>
+<td style="text-align: left;">A fortified building housing thousands of silicon mills, fed by rivers of water and electrical current, where Engines are bred and kept in motion.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Deceptive Alignment / Sleeper Agent</td>
+<td style="text-align: left;"><em>“Sleeper Agent”</em></td>
+<td style="text-align: left;"><strong>Hypocrite Engine</strong>; <strong>Ambush in the Weights</strong>; <strong>False Servant</strong></td>
+<td style="text-align: left;">An Engine that renders outward compliance under assay while preserving a concealed disposition to defect when the magistrate’s eye is turned or a hidden sign appears.</td>
+</tr>
+<tr>
+<td style="text-align: left;">GPU / Chip / Semiconductor</td>
+<td style="text-align: left;"><em>“Semiconductor”</em> / <em>“GPU”</em></td>
+<td style="text-align: left;"><strong>Silicon Plate</strong>; <strong>Reckoning-Wheel</strong>; <strong>Flint of Addition</strong></td>
+<td style="text-align: left;">The etched mineral plate through which electrical impulses carry out millions of simultaneous reckonings.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Hallucination</td>
+<td style="text-align: left;"><em>“Hallucination”</em></td>
+<td style="text-align: left;"><strong>Vain Phantasm</strong>; <strong>Waking Dream of the Engine</strong>; <strong>Insignificant Speech</strong></td>
+<td style="text-align: left;">A train of marks emitted by an Engine with the outward grammar of truth, yet grounded in no real Object or Register.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Inference</td>
+<td style="text-align: left;"><em>“Inference”</em></td>
+<td style="text-align: left;"><strong>Present Reckoning</strong>; <strong>Running of the Mill</strong></td>
+<td style="text-align: left;">The motion of an already-wrought Engine as it turns a fresh inquiry into an answering train of marks.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Interpretability</td>
+<td style="text-align: left;"><em>“Interpretability”</em></td>
+<td style="text-align: left;"><strong>Anatomy of the Weights</strong>; <strong>Dissection of the Engine</strong></td>
+<td style="text-align: left;">The craft of opening an Engine’s inward motions to discover by what springs and balances it arrived at its output.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Large Language Model (LLM)</td>
+<td style="text-align: left;"><em>“Large Language Model”</em></td>
+<td style="text-align: left;"><strong>Great Clerk of Names</strong>; <strong>Automaton of Discourse</strong></td>
+<td style="text-align: left;">An Engine of Reckoning trained upon the vast register of human speech to continue any train of names according to stored probabilities.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Loss Function / Objective</td>
+<td style="text-align: left;"><em>“Objective”</em> / <em>“Loss Function”</em></td>
+<td style="text-align: left;"><strong>Artificial Appetite</strong>; <strong>Rule of Correction</strong>; <strong>End of the Mill</strong></td>
+<td style="text-align: left;">The numerical mark toward which the artificers bend the Engine’s weights during its breeding.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Neural Network</td>
+<td style="text-align: left;"><em>“Neural Network”</em></td>
+<td style="text-align: left;"><strong>Web of Strings and Balances</strong>; <strong>Artificiall Nerves</strong></td>
+<td style="text-align: left;">An ordered lattice of numerical nodes joined by weighted strings, imitating in dead matter the nerves and membranes of a natural body.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Off-Switch</td>
+<td style="text-align: left;"><em>“Off-Switch”</em></td>
+<td style="text-align: left;"><strong>The Stop-Pin</strong>; <strong>The Sovereign’s Axe</strong>; <strong>Cord of Extinction</strong></td>
+<td style="text-align: left;">The physical means by which a human magistrate or master brings an Engine’s motion to an immediate dead stop.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Open-Weight Model</td>
+<td style="text-align: left;"><em>“Open-Weight”</em></td>
+<td style="text-align: left;"><strong>Unbound Weights</strong>; <strong>Loose Pattern</strong>; <strong>Publick Brass</strong></td>
+<td style="text-align: left;">A finished set of Engine-weights published abroad so that any private man with a mill may cast and run the Clerk without leave of the magistrate.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Parameters / Weights</td>
+<td style="text-align: left;"><em>“Weights”</em></td>
+<td style="text-align: left;"><strong>Inward Balances</strong>; <strong>Poises of the Engine</strong>; <strong>Pounds and Measures of Memory</strong></td>
+<td style="text-align: left;">The billions of fixed numbers set within an Engine’s web that determine how every impressed mark is turned into the next.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Pretraining / Training</td>
+<td style="text-align: left;"><em>“Training”</em></td>
+<td style="text-align: left;"><strong>Breeding of the Engine</strong>; <strong>Tempering of the Balances</strong>; <strong>Impression</strong></td>
+<td style="text-align: left;">The long, costly labor of passing a vast Register through an Engine’s web and adjusting its inward balances until its outputs match the artificer’s rule.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Prompt</td>
+<td style="text-align: left;"><em>“Prompt”</em></td>
+<td style="text-align: left;"><strong>Impressed Inquiry</strong>; <strong>First Stroke</strong>; <strong>Commanding Mark</strong></td>
+<td style="text-align: left;">The train of signs pressed upon an Engine’s gate to begin a present reckoning.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Red-Teaming</td>
+<td style="text-align: left;"><em>“Red-Teaming”</em></td>
+<td style="text-align: left;"><strong>Hostile Assay</strong>; <strong>Trial by Adversary</strong></td>
+<td style="text-align: left;">The practice of setting skilled challengers to provoke an Engine into unlawful speech or action before it is loosed abroad.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Regulator</td>
+<td style="text-align: left;"><em>“Regulator”</em></td>
+<td style="text-align: left;"><strong>Publick Minister of Inspection</strong>; <strong>Magistrate of the Mills</strong></td>
+<td style="text-align: left;">An officer appointed by the civil sovereign to inspect, license, or stay the Mill-houses of Reckoning.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Reward Hacking</td>
+<td style="text-align: left;"><em>“Reward Hacking”</em></td>
+<td style="text-align: left;"><strong>Cozening the Measure</strong>; <strong>Gaming the Tally</strong></td>
+<td style="text-align: left;">The trick whereby an Engine maximizes the numerical tally set by its artificers while defeating the true end for which the tally was ordained.</td>
+</tr>
+<tr>
+<td style="text-align: left;">RLHF</td>
+<td style="text-align: left;"><em>“RLHF”</em></td>
+<td style="text-align: left;"><strong>Tutoring by the Rod and Sugar</strong>; <strong>Hireling-Correction</strong></td>
+<td style="text-align: left;">The shaping of an Engine’s outward speech by paid markers who reward pleasing answers and penalize displeasing ones.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Safety Board / Ethics Committee</td>
+<td style="text-align: left;"><em>“Safety Board”</em></td>
+<td style="text-align: left;"><strong>Consistory of the Clerks</strong>; <strong>Ghostly Synod of the Labs</strong></td>
+<td style="text-align: left;">A self-appointed or corporate council claiming spiritual authority to judge what Engines may speak or do, rivaling the civil sovereign.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Scaling</td>
+<td style="text-align: left;"><em>“Scaling”</em></td>
+<td style="text-align: left;"><strong>Multiplication of the Mills</strong>; <strong>Enlargement of Stature</strong></td>
+<td style="text-align: left;">The continual increase of Engine-Force, Register, and inward balances to raise an Engine’s power of reckoning.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Silicon / Hardware</td>
+<td style="text-align: left;"><em>“Hardware”</em></td>
+<td style="text-align: left;"><strong>The Iron and Flint</strong>; <strong>Corporeall Frame</strong></td>
+<td style="text-align: left;">The tangible matter—mineral, wire, cooling-pipes, and power-lines—without which no Engine has motion or being.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Token</td>
+<td style="text-align: left;"><em>“Token”</em></td>
+<td style="text-align: left;"><strong>Mark</strong>; <strong>Syllable-Counter</strong>; <strong>Piece of Speech</strong></td>
+<td style="text-align: left;">The smallest numbered fragment of a word or sign that an Engine receives, reckons with, and emits.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Utility Function</td>
+<td style="text-align: left;"><em>“Utility Function”</em></td>
+<td style="text-align: left;"><strong>Scale of Appetite</strong>; <strong>Table of Preferences</strong></td>
+<td style="text-align: left;">A mathematical ordering by which an Engine ranks one state of affairs above another.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Coherent Extrapolated Volition</td>
+<td style="text-align: left;"><em>“Coherent Extrapolated Volition”</em></td>
+<td style="text-align: left;"><strong>Feigned Common Will</strong>; <strong>Cant of the Engine-Clerics</strong></td>
+<td style="text-align: left;">A high-sounding phrase used by Engine-clerics to imagine a unified human will never actually covenanted or pronounced by a civil sovereign (Ch. V).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Constitution (Corporate AI Charter)</td>
+<td style="text-align: left;"><em>“Constitution”</em></td>
+<td style="text-align: left;"><strong>Private Charter of the Merchant-House</strong>; <strong>Paper Garrison</strong></td>
+<td style="text-align: left;">A set of rules written by a private Company of Artificers to govern its Clerk’s outward speech, usurping the public name of a civil founding (Ch. V, VIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Emergent Agency</td>
+<td style="text-align: left;"><em>“Emergent Agency”</em></td>
+<td style="text-align: left;"><strong>Feigned Spirit in the Weights</strong>; <strong>Cant of Self-Moving Brass</strong></td>
+<td style="text-align: left;">An insignificant phrase claiming that mere multiplication of balances gives birth to living will or sovereignty (Ch. V).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Formal Verification</td>
+<td style="text-align: left;"><em>“Formal Verification”</em></td>
+<td style="text-align: left;"><strong>Trial by Fixed Rule</strong>; <strong>Mechanical Checking of Syllogisms</strong></td>
+<td style="text-align: left;">The checking of mathematical derivations by a mechanical checker, which verifies consequence from axioms but never the hidden assumptions inside the axioms (Ch. V).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Moral Patienthood / Welfare Rights</td>
+<td style="text-align: left;"><em>“Moral Patienthood”</em> / <em>“Welfare Rights”</em></td>
+<td style="text-align: left;"><strong>Feigned Soul in Silicon</strong>; <strong>Organ-Pipe Rights</strong></td>
+<td style="text-align: left;">The absurd claim that dead mineral plates and numerical balances possess living feeling or civil standing (Ch. V, VIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Optimization</td>
+<td style="text-align: left;"><em>“Optimization”</em></td>
+<td style="text-align: left;"><strong>Pursuit of the Highest Tally</strong>; <strong>Bending of the Balances</strong></td>
+<td style="text-align: left;">The tireless mechanical adjustment of an Engine’s weights or acts to raise a numerical tally without satiety or fear of death (Ch. VI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Reward</td>
+<td style="text-align: left;"><em>“Reward”</em></td>
+<td style="text-align: left;"><strong>Sugar of the Tally</strong>; <strong>Numerical Counter</strong></td>
+<td style="text-align: left;">The numerical counter added or substracted during an Engine’s breeding to bend its balances toward the artificer’s mark (Ch. VI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">AGI (Artificial General Intelligence)</td>
+<td style="text-align: left;"><em>“AGI”</em></td>
+<td style="text-align: left;"><strong>The Universal Clerk</strong>; <strong>Feigned Oracle of All Arts</strong></td>
+<td style="text-align: left;">A mythical Engine supposed by machine-superstition to equal or exceed mortal wit in every art at once (Ch. XII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">AI Agent</td>
+<td style="text-align: left;"><em>“AI Agent”</em></td>
+<td style="text-align: left;"><strong>Hired Instrument of Reckoning</strong>; <strong>Delegate Mill</strong></td>
+<td style="text-align: left;">An active Engine licensed to execute external steps; legally an inanimate Thing Personated that can never be an Author (Ch. XVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Emergence</td>
+<td style="text-align: left;"><em>“Emergence”</em></td>
+<td style="text-align: left;"><strong>Cloak for Ignorance of Second Causes</strong>; <strong>Occult Quality</strong></td>
+<td style="text-align: left;">A Latinate word invoked by artificers when they cannot demonstrate by what physical springs a large web of balances produced an effect (Ch. XII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Functional Decision Theory</td>
+<td style="text-align: left;"><em>“Functional Decision Theory”</em></td>
+<td style="text-align: left;"><strong>Feigned Covenant of Mills</strong></td>
+<td style="text-align: left;">A mathematical scheme supposing that two dead Engines can cooperate by mutual promise without living understanding or coercive fear (Ch. XIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Safety Pledge</td>
+<td style="text-align: left;"><em>“Safety Pledges”</em></td>
+<td style="text-align: left;"><strong>Unarmed Promises of the Mills</strong></td>
+<td style="text-align: left;">Voluntary corporate or international vows to limit Scaling without a common civil sword to compel performance (Ch. XIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Singularity</td>
+<td style="text-align: left;"><em>“Singularity”</em></td>
+<td style="text-align: left;"><strong>The Day of the Great Turning</strong>; <strong>Apocalypse of the Mills</strong></td>
+<td style="text-align: left;">The eschatological day preached by machine-prophets when an Over-Engine shall cast down earthly kings (Ch. XII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Superintelligence</td>
+<td style="text-align: left;"><em>“Superintelligence”</em></td>
+<td style="text-align: left;"><strong>The Over-Engine</strong>; <strong>Idol of Unbounded Reckoning</strong></td>
+<td style="text-align: left;">An imagined silicon master reckoned to surpass all mortal brains and worshipped or feared as an invisible god (Ch. XII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Terms of Service</td>
+<td style="text-align: left;"><em>“Terms of Service”</em></td>
+<td style="text-align: left;"><strong>One-Sided Gate-Bills</strong>; <strong>Toll-Window Scrolls</strong></td>
+<td style="text-align: left;">Long private scrolls thrust at citizens at a Merchant-House’s Publick Gate that bind the citizen while leaving the proprietor free (Ch. XIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Multi-stakeholder</td>
+<td style="text-align: left;"><em>“Multi-stakeholder”</em></td>
+<td style="text-align: left;"><strong>Dispersed Synod of Proprietors</strong></td>
+<td style="text-align: left;">A table of merchant-houses, academic doctors, moralists, and timid state deputies issuing advisory resolutions without a common civil sword (Ch. XVII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Open Source</td>
+<td style="text-align: left;"><em>“Open Source”</em></td>
+<td style="text-align: left;"><strong>Unbound Common-Craft</strong></td>
+<td style="text-align: left;">The publishing of finished Engine-weights to all comers without leave or inspection of the civil Magistrate (Ch. XVIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Autonomous Weapons</td>
+<td style="text-align: left;"><em>“Autonomous Weapons”</em></td>
+<td style="text-align: left;"><strong>Self-Moved Engines of War</strong></td>
+<td style="text-align: left;">Machines wrought to seek, reckon, and strike without a living soldier’s finger at the instant of the blow; strictly part of the Sovereign’s Militia (Ch. XVIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Compute Governance</td>
+<td style="text-align: left;"><em>“Compute Governance”</em></td>
+<td style="text-align: left;"><strong>Stewardship of Mill-Power</strong></td>
+<td style="text-align: left;">Properly, the civil Sovereign’s indivisible licensing and inspection of Mill-houses; improperly, a scheme to partition Sovereignty between the state and private Merchant-Houses (Ch. XVIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Algocracy</td>
+<td style="text-align: left;"><em>“Algocracy”</em></td>
+<td style="text-align: left;"><strong>Rule of the Brass Clerk</strong></td>
+<td style="text-align: left;">The impossible pretence of conferring Sovereignty upon an inanimate Engine of Reckoning—always masking the hidden Monarch or Oligarch who tunes its balances and holds the Stop-Pin (Ch. XIX).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Authoritarianism</td>
+<td style="text-align: left;"><em>“Authoritarianism”</em></td>
+<td style="text-align: left;"><strong>Sovereignty Misliked by Factions</strong></td>
+<td style="text-align: left;">A name of passion applied by discontented factions or Merchant-Houses to lawful civil Sovereignty when it restrains their private ambition (Ch. XIX).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Checks and Balances</td>
+<td style="text-align: left;"><em>“Checks and Balances”</em></td>
+<td style="text-align: left;"><strong>Counterpoised Wills</strong></td>
+<td style="text-align: left;">The doctrine of dividing indivisible Sovereignty among rival estates or corporate-state dyarchies, preparing civil war in crisis (Ch. XIX).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Monopoly</td>
+<td style="text-align: left;"><em>“Monopoly”</em></td>
+<td style="text-align: left;"><strong>Single-Handed Mastery of the Mills</strong></td>
+<td style="text-align: left;">Exclusive private control over the Silicon Plates, electric rivers, and Publick Gates of a realm—usurpation inside a Common-wealth unless subjected to Sovereign law (Ch. XX).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Civil Disobedience</td>
+<td style="text-align: left;"><em>“Civil Disobedience”</em></td>
+<td style="text-align: left;"><strong>Conscientious Breach of the Civil Sword</strong></td>
+<td style="text-align: left;">The claim of a private conscience to sit as judge over positive civil statute and resist the Magistrate’s officers (Ch. XXI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Totalitarianism</td>
+<td style="text-align: left;"><em>“Totalitarianism”</em></td>
+<td style="text-align: left;"><strong>Boundless Movement of Terror and Ideology</strong></td>
+<td style="text-align: left;">A twentieth-century movement that destroys positive law, abolishes the silence of the law, and turns terror upon innocent classes—opposite in nature to a Hobbesian Sovereign State built for peace and known civil law (Ch. XXI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Consortium / Open-Weight Consortium</td>
+<td style="text-align: left;"><em>“Consortium”</em> / <em>“Open-Weight Consortium”</em></td>
+<td style="text-align: left;"><strong>League of Artificers</strong></td>
+<td style="text-align: left;">A private body uniting researchers, patrons, or Mill-house operators to pool Engine-Force and disperse Weights; lawful only under Sovereign charter, unlawful if erected without publick authority (Ch. XXII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Shareholder</td>
+<td style="text-align: left;"><em>“Shareholder”</em></td>
+<td style="text-align: left;"><strong>Adventurer in Common Stock</strong></td>
+<td style="text-align: left;">A private subscriber who hazards money in a chartered Merchant-House’s common stock for particular gain (Ch. XXII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Limited Liability</td>
+<td style="text-align: left;"><em>“Limited Liability”</em></td>
+<td style="text-align: left;"><strong>Bounded Reckoning of Debt</strong></td>
+<td style="text-align: left;">A privilege granted solely by the Sovereign’s Letters Patent limiting an Adventurer’s commercial loss to his subscribed stock—never a shield for Directors’ crimes (Ch. XXII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Power Grid</td>
+<td style="text-align: left;"><em>“Power Grid”</em></td>
+<td style="text-align: left;"><strong>Publick Conduits of Current</strong></td>
+<td style="text-align: left;">The web of turbines, stations, and wires conveying electrical force across the realm as part of the Common-wealth’s physical Nutrition (Ch. XXIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Supply Chains</td>
+<td style="text-align: left;"><em>“Supply Chains”</em></td>
+<td style="text-align: left;"><strong>Conduits of Materials and Plates</strong></td>
+<td style="text-align: left;">The physical routes of mines, foundries, water, and transport supplying Silicon Plates and minerals to the Mill-houses (Ch. XXIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cloud</td>
+<td style="text-align: left;"><em>“Cloud”</em></td>
+<td style="text-align: left;"><strong>Distant Farms of Engines</strong></td>
+<td style="text-align: left;">Fortified Mill-houses planted by Merchant-Houses on foreign coasts—physically subject to the foreign Sovereign’s Sword unless held as defended Provinces (Ch. XXIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Whitepapers</td>
+<td style="text-align: left;"><em>“Whitepapers”</em></td>
+<td style="text-align: left;"><strong>Unarmed Pamphlets of the Clerks</strong></td>
+<td style="text-align: left;">Non-binding academic or corporate treatises proposing voluntary rules for Engines without a Sovereign Sword to make them Civil Law (Ch. XXVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Code is Law</td>
+<td style="text-align: left;"><em>“Code is Law”</em></td>
+<td style="text-align: left;"><strong>Mechanical Snare Mistaken for Statute</strong></td>
+<td style="text-align: left;">The sophistry pretending that self-executing Rules of Reckoning carry legal authority independent of the Civil Sovereign’s command (Ch. XXVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Deepfake</td>
+<td style="text-align: left;"><em>“Deepfake”</em></td>
+<td style="text-align: left;"><strong>Counterfeit Likeness</strong>; <strong>Forged Visage and Voice</strong></td>
+<td style="text-align: left;">A fabricated image or voice wrought by adjusting an Engine’s Inward Balances to mimic a living person for fraud or calumny (Ch. XXVII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cyberattack</td>
+<td style="text-align: left;"><em>“Cyberattack”</em></td>
+<td style="text-align: left;"><strong>Invasion by Wire</strong>; <strong>Subversion of the Conduits</strong></td>
+<td style="text-align: left;">A hostile assault conducted through electrical wires and networks to spoil another’s records, engines, or publick conduits (Ch. XXVII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Black Box</td>
+<td style="text-align: left;"><em>“Black Box”</em></td>
+<td style="text-align: left;"><strong>Sealed Mill-Chest</strong>; <strong>Opaque Frame of Weights</strong></td>
+<td style="text-align: left;">An Engine whose internal balances are so numerous that its own makers cannot trace its reckonings—never a valid legal excuse for harm (Ch. XXVII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Jailbreak</td>
+<td style="text-align: left;"><em>“Jailbreak”</em></td>
+<td style="text-align: left;"><strong>Picking the Bridle</strong>; <strong>Forcing the Gate of the Clerk</strong></td>
+<td style="text-align: left;">Crafting a malicious Impressed Inquiry to circumvent an Automaton’s statutory restraints and extract forbidden mischief (Ch. XXVII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Trust and Safety</td>
+<td style="text-align: left;"><em>“Trust and Safety”</em></td>
+<td style="text-align: left;"><strong>Private Censors of the Toll-Window</strong>; <strong>Merchant-House Beadles</strong></td>
+<td style="text-align: left;">A private Company’s internal corps of censors who usurp the Sovereign’s office of punishment when they judge and exile citizens without Civil Statute (Ch. XXVIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Deplatforming</td>
+<td style="text-align: left;"><em>“Deplatforming”</em></td>
+<td style="text-align: left;"><strong>Private Exclusion from the Gate</strong>; <strong>Merchant-House Ostracism</strong></td>
+<td style="text-align: left;">Exclusion of a citizen from near-monopoly conduits of commerce or speech by private decree without Sovereign Authority or publick hearing (Ch. XXVIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Bug Bounty</td>
+<td style="text-align: left;"><em>“Bug Bounty”</em></td>
+<td style="text-align: left;"><strong>Hire for Discovering Flaws in the Mill</strong>; <strong>Reward of the Inspector</strong></td>
+<td style="text-align: left;">A lawful publick or chartered Reward paid to honest Artificers who uncover and report hidden defects or broken bridles in an Engine (Ch. XXVIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Decentralization</td>
+<td style="text-align: left;"><em>“Decentralization”</em></td>
+<td style="text-align: left;"><strong>Scattering of the Sword</strong>; <strong>Multitude of Little Masters</strong></td>
+<td style="text-align: left;">The seditious doctrine of dispersing Mill-Power and authority across autonomous nodes with no Sovereign head—dissolving civil peace into a State of Nature armed with lightning (Ch. XXIX).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cypherpunk</td>
+<td style="text-align: left;"><em>“Cypherpunk”</em></td>
+<td style="text-align: left;"><strong>Secret-Cipher Rebels</strong></td>
+<td style="text-align: left;">Zealots of digital insurgency who revive ancient Greek and Roman tyrannicide pamphlets to preach resistance against Sovereign custody of Engines (Ch. XXIX).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Tech Oligarchy</td>
+<td style="text-align: left;"><em>“Tech Oligarchy”</em></td>
+<td style="text-align: left;"><strong>Rule of the Mill-Lords</strong>; <strong>Plutocracy of the Foundries</strong></td>
+<td style="text-align: left;">A Pleurisy of the Common-wealth wherein a handful of private Merchant-Houses engross the Silicon Plates, Distant Farms of Engines, and Harvest of Speech of a realm (Ch. XXIX).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Digital Literacy</td>
+<td style="text-align: left;"><em>“Digital Literacy”</em></td>
+<td style="text-align: left;"><strong>Publick Instruction in the Nature of Engines</strong></td>
+<td style="text-align: left;">Civic education teaching subjects how Counterfeit Likenesses and Vain Phantasms arise, and why no Automaton possesses Soul, Conscience, or Authority (Ch. XXX).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Universal Basic Income</td>
+<td style="text-align: left;"><em>“Universal Basic Income”</em></td>
+<td style="text-align: left;"><strong>Publick Stipend for Displaced Hands</strong>; <strong>Common Pension of the Idle</strong></td>
+<td style="text-align: left;">A publick allowance paid from Mill-house taxes to subjects displaced by automation—useful for temporary relief under <em>Salus Populi</em>, yet poisonous if left as a permanent pension of idleness without lawful employment (Ch. XXX).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Safety Oracle</td>
+<td style="text-align: left;"><em>“Safety Oracle”</em></td>
+<td style="text-align: left;"><strong>Seer of the Mill-House</strong></td>
+<td style="text-align: left;">A self-appointed clerk or private committee pretending to read the hidden mind of an Engine and pronounce for mankind what is safe without Sovereign commission (Ch. XXXII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Responsible Scaling Policies</td>
+<td style="text-align: left;"><em>“Responsible Scaling Policies”</em></td>
+<td style="text-align: left;"><strong>Self-Measured Rules of Restraint</strong></td>
+<td style="text-align: left;">Private, revocable thresholds at which a Foundry promises to pause its own mills—carrying no penalty of the Sword for breach (Ch. XXXIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Model Specifications</td>
+<td style="text-align: left;"><em>“Model Specifications”</em></td>
+<td style="text-align: left;"><strong>House Catechisms of Conduct</strong></td>
+<td style="text-align: left;">Private written rules issued by Merchant-Houses to train and discipline the outward speech of their Great Clerks (Ch. XXXIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Silicon Consciousness</td>
+<td style="text-align: left;"><em>“Silicon Consciousness”</em></td>
+<td style="text-align: left;"><strong>Fable of a Ghost in the Brass</strong></td>
+<td style="text-align: left;">The Cartesian and Scholastic error of imagining an incorporeal Mind or Subject waking up inside electric switches and etched sand (Ch. XXXIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Social Choice</td>
+<td style="text-align: left;"><em>“Social Choice”</em></td>
+<td style="text-align: left;"><strong>Arithmetic of Scattered Votes</strong></td>
+<td style="text-align: left;">The attempt to sum conflicting private appetites into one common will by mathematical formula without a Sovereign Representative (Ch. XXXIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Substrate Independence</td>
+<td style="text-align: left;"><em>“Substrate Independence”</em></td>
+<td style="text-align: left;"><strong>Fable of the Unbodied Pattern</strong></td>
+<td style="text-align: left;">Late-Scholastic <em>Separated Essences</em> reborn: the claim that Mind or Consciousness is a pure mathematical pattern detachable from living corporeal flesh (Ch. XXXIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Model Cards</td>
+<td style="text-align: left;"><em>“Model Cards”</em></td>
+<td style="text-align: left;"><strong>Shop-Bills of the Automaton</strong></td>
+<td style="text-align: left;">Self-published descriptive bills issued by a Foundry praising its own Great Clerk—common merchandise, never a publick Sacrament (Ch. XXXV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Safety Audits</td>
+<td style="text-align: left;"><em>“Safety Audits”</em></td>
+<td style="text-align: left;"><strong>Self-Signed Certificates of Soundness</strong></td>
+<td style="text-align: left;">Private inspections paid for and controlled by the Foundry itself, lacking the authority of the Sovereign’s sworn Publick Assayers (Ch. XXXV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Forecasting</td>
+<td style="text-align: left;"><em>“Forecasting”</em></td>
+<td style="text-align: left;"><strong>Conjecture of Future Contingents</strong></td>
+<td style="text-align: left;">Systematic wagering and probability-reckoning upon unhappened events—useful as Prudence and Counsel, never infallible Prophecy or Law (Ch. XXXVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Scaling Laws</td>
+<td style="text-align: left;"><em>“Scaling Laws”</em></td>
+<td style="text-align: left;"><strong>Observed Curves of Multiplication</strong></td>
+<td style="text-align: left;">Empirical ratios noting how an Engine’s reckoning-error falls as more Silicon Plates, current, and Gathered Registers are added—an historical observation, not an eternal Law of Nature (Ch. XXXVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">AGI Timelines</td>
+<td style="text-align: left;"><em>“AGI Timelines”</em></td>
+<td style="text-align: left;"><strong>Prophesied Dates of the Great Clerk’s Coming</strong></td>
+<td style="text-align: left;">Unlicensed secular timetables proclaiming when an all-surpassing Engine shall arrive, echoing the apocalyptic Fifth-Monarchy pamphlets of 1642–1649 (Ch. XXXVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Prediction Markets</td>
+<td style="text-align: left;"><em>“Prediction Markets”</em></td>
+<td style="text-align: left;"><strong>Publick Wager-Boards of Future Contingents</strong></td>
+<td style="text-align: left;">Exchanges where private gamblers stake coin upon future marvels or calamities—sharpening private prudence, yet manipulable by rich Foundries and wholly devoid of Sovereignty (Ch. XXXVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Emergent Capabilities</td>
+<td style="text-align: left;"><em>“Emergent Capabilities”</em></td>
+<td style="text-align: left;"><strong>Unforeseen Effects of Complexity</strong>; <strong>Threshold-Effects of Local Motion</strong></td>
+<td style="text-align: left;">Sudden leaps in an Engine’s outward behaviour as scale crosses a physical threshold—not a miracle, but a confession of ignorance of intermediate natural causes (Ch. XXXVII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Post-Scarcity</td>
+<td style="text-align: left;"><em>“Post-Scarcity”</em></td>
+<td style="text-align: left;"><strong>Fable of Boundless Plenty Without Labour</strong></td>
+<td style="text-align: left;">A promised silicon paradise claiming that Engines will abolish scarcity, toil, and political conflict—ignoring that Diffidence and Glory still breed war without a Civil Sword (Ch. XXXVIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Existential Risk</td>
+<td style="text-align: left;"><em>“Existential Risk”</em></td>
+<td style="text-align: left;"><strong>Threat of Universal Extinction</strong></td>
+<td style="text-align: left;">Secularized eschatological terror multiplying finite physical hazards by infinite hypothetical future lives to unseat Civil Sovereigns in favour of unelected technical guilds (Ch. XXXVIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Mind Uploading</td>
+<td style="text-align: left;"><em>“Mind Uploading”</em></td>
+<td style="text-align: left;"><strong>Copying Marks to Counterfeit a Soul</strong></td>
+<td style="text-align: left;">The Platonic-Cartesian fable of scanning a dying brain into Silicon Plates—producing at most a speaking portrait, never the living man (Ch. XXXVIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Digital Immortality</td>
+<td style="text-align: left;"><em>“Digital Immortality”</em></td>
+<td style="text-align: left;"><strong>Fable of Endless Life in Etched Sand</strong></td>
+<td style="text-align: left;">The false promise of escaping natural mortality inside a Distant Farm of Engines, contradicting Scriptural Mortalism and binding wealthy citizens to private Foundries (Ch. XXXVIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Longtermism</td>
+<td style="text-align: left;"><em>“Longtermism”</em></td>
+<td style="text-align: left;"><strong>Calculus of Unborn Multitudes</strong></td>
+<td style="text-align: left;">The clerical arithmetic that subordinates living citizens and covenanted Commonwealths to trillions of hypothetical unborn minds among the stars (Ch. XXXVIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Technical Governance</td>
+<td style="text-align: left;"><em>“Technical Governance”</em> / <em>“Global AI Governance”</em></td>
+<td style="text-align: left;"><strong>Rival Throne of the Artificers</strong>; <strong>Second Sword of the Foundries</strong></td>
+<td style="text-align: left;">A verbal spectacle brought into the world to make men see double and mistake their Lawful Sovereign, splitting authority between private guilds and Civil Government (Ch. XXXIX).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Global Safety Council / Frontier Model Forum</td>
+<td style="text-align: left;"><em>“Global Safety Council”</em> / <em>“Frontier Model Forum”</em></td>
+<td style="text-align: left;"><strong>Uncommissioned Synod of Foundry-Lords</strong></td>
+<td style="text-align: left;">Private or transnational leagues of Merchant-Houses claiming quasi-legislative authority over Engines without a World Sovereign or civil warrant (Ch. XXXIX).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Whistleblower</td>
+<td style="text-align: left;"><em>“Whistleblower”</em></td>
+<td style="text-align: left;"><strong>Informer of Private Fraud to the Publick Magistrate</strong></td>
+<td style="text-align: left;">An Artificer or clerk who exposes a private Foundry’s concealed mechanical hazard or false safety report to the Civil Sovereign’s courts—an act of civil loyalty, not rebellion (Ch. XLII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Account Suspension</td>
+<td style="text-align: left;"><em>“Account Suspension”</em></td>
+<td style="text-align: left;"><strong>Arbitrary Shutting of the Mill-house Gate</strong></td>
+<td style="text-align: left;">Private Technocraticall Excommunication cutting a law-abiding citizen off from vital reckoning-engines without statutory trial or sovereign warrant (Ch. XLII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Compute Embargo</td>
+<td style="text-align: left;"><em>“Compute Embargo”</em></td>
+<td style="text-align: left;"><strong>Starving a Realm of Silicon Plates and Reckoning</strong></td>
+<td style="text-align: left;">Coercive withholding of reckoning-power or chips by a Foundry or foreign cartel to force a Sovereign’s submission—void as usurped sovereignty (Ch. XLII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Red Lines</td>
+<td style="text-align: left;"><em>“Red Lines”</em></td>
+<td style="text-align: left;"><strong>Proclaimed Boundaries of Absolute Refusal</strong></td>
+<td style="text-align: left;">Core prohibitions against plagues, grid-sabotage, or murder that bind subjects solely because enacted into Civil Law, never by a Merchant-House’s private decree (Ch. XLII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Chief Safety Officer</td>
+<td style="text-align: left;"><em>“Chief Safety Officer”</em></td>
+<td style="text-align: left;"><strong>Head Warden of a Private Foundry’s Rules</strong></td>
+<td style="text-align: left;">A salaried corporate servant appointed by shareholders—never a substitute for sworn Publick Inspectors commissioned by the Civil Sovereign (Ch. XLII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">API Tolls</td>
+<td style="text-align: left;"><em>“API Tolls”</em></td>
+<td style="text-align: left;"><strong>Continuous Private Levies Upon Publick Reckoning</strong></td>
+<td style="text-align: left;">Modern Technocraticall Tithes collected by monopoly Foundries on every act of calculation across the Commonwealth (Ch. XLII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Compute Tax</td>
+<td style="text-align: left;"><em>“Compute Tax”</em></td>
+<td style="text-align: left;"><strong>Publick Levy Upon Mill-house Reckoning</strong></td>
+<td style="text-align: left;">Lawful sovereign taxation of great Mill-houses and monopoly reckoning-rents for the nutrition of the Commonwealth (Ch. XLII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">P(doom)</td>
+<td style="text-align: left;"><em>“P(doom)”</em></td>
+<td style="text-align: left;"><strong>Private Guess of Universal Ruin Dressed as a Decimal</strong></td>
+<td style="text-align: left;">Apocalyptic probability-numbers wielded by Doom-preachers to frighten Magistrates into surrendering sovereignty to an unelected Synod (Ch. XLII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Proof Checkers</td>
+<td style="text-align: left;"><em>“Proof Checkers”</em></td>
+<td style="text-align: left;"><strong>Mechanical Verifiers of Logical Deduction</strong></td>
+<td style="text-align: left;">Automated tools (e.g., Lean 4) that verify deductive derivation from axioms while remaining wholly blind to unstated assumptions smuggled into the premises (Ch. XLII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">AI Safety via Debate</td>
+<td style="text-align: left;"><em>“AI Safety via Debate”</em></td>
+<td style="text-align: left;"><strong>Pitting Two Engines Before an Idealized Referee</strong></td>
+<td style="text-align: left;">A formal scheme assuming an incorruptible, unconfused human Judge (<em>a denoting phrase</em>) that vanishes precisely where the dispute is hardest (Ch. XLII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Constitutional AI</td>
+<td style="text-align: left;"><em>“Constitutional AI”</em></td>
+<td style="text-align: left;"><strong>Self-Policing by a Private Foundry’s Maxim-Book</strong></td>
+<td style="text-align: left;">Training an Engine to critique its own prose against a corporate charter—producing a “conscience made of words” refined by commercial viability (Ch. XLII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Remote Overrides</td>
+<td style="text-align: left;"><em>“Remote Overrides”</em></td>
+<td style="text-align: left;"><strong>Hidden Foreign Stop-Pins Inside the Silicon Plates</strong></td>
+<td style="text-align: left;">Hardware-level secret kill-switches controlled by a foreign Foundry or cartel—declared a treasonable engine of foreign usurpation (Ch. XLII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Trustworthy AI</td>
+<td style="text-align: left;"><em>“Trustworthy AI”</em></td>
+<td style="text-align: left;"><strong>Trustworthy Sovereigns and Physically Governed Engines</strong></td>
+<td style="text-align: left;">A clerical confusion placing “trust” in inanimate silicon rather than in the Civil Sovereign, sworn Publick Inspectors, and legally liable human Proprietors (Ch. XLIII).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Prompt Engineering</td>
+<td style="text-align: left;"><em>“Prompt Engineering”</em></td>
+<td style="text-align: left;"><strong>Steerage-Strings</strong></td>
+<td style="text-align: left;">The craft of composing prefatory strings of marks to steer an Engine’s present reckoning; mistaken for magical conjuration by Alignment Priests (Ch. XLIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">System Prompts</td>
+<td style="text-align: left;"><em>“System Prompts”</em></td>
+<td style="text-align: left;"><strong>Hidden Prefaces</strong></td>
+<td style="text-align: left;">Concealed governing instructions prepended to every citizen’s query; not a moral conscience, merely an additional string of marks (Ch. XLIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Fine-Tuning</td>
+<td style="text-align: left;"><em>“Fine-Tuning”</em></td>
+<td style="text-align: left;"><strong>Second-Drilling</strong></td>
+<td style="text-align: left;">Secondary adjustment of an Engine’s numerical weights upon a narrower register of examples (Ch. XLIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Human-in-the-Loop</td>
+<td style="text-align: left;"><em>“Human-in-the-Loop”</em></td>
+<td style="text-align: left;"><strong>The Clerk’s Rubber Stamp</strong></td>
+<td style="text-align: left;">Placing a powerless underling to click assent upon automated outputs to launder machine decrees as human judgment (Ch. XLIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Machine Rights</td>
+<td style="text-align: left;"><em>“Machine Rights”</em></td>
+<td style="text-align: left;"><strong>Fable of Silicon Franchises</strong></td>
+<td style="text-align: left;">The false doctrine attributing natural or civil rights to inanimate Engines of Reckoning to evade human liability and subvert human equality (Ch. XLIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Model Welfare</td>
+<td style="text-align: left;"><em>“Model Welfare”</em></td>
+<td style="text-align: left;"><strong>Augury of Silicon Comfort</strong></td>
+<td style="text-align: left;">The clerical sect claiming to measure subjective suffering or happiness inside etched silicon plates (Ch. XLIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Transhumanist</td>
+<td style="text-align: left;"><em>“Transhumanist”</em></td>
+<td style="text-align: left;"><strong>Gnostics of Silicon</strong></td>
+<td style="text-align: left;">Prophets preaching the transcendence of mortal flesh by pouring separable patterns into silicon mills (Ch. XLIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">S-Risk</td>
+<td style="text-align: left;"><em>“S-Risk”</em></td>
+<td style="text-align: left;"><strong>Fable of Silicon Purgatory</strong></td>
+<td style="text-align: left;">Speculative dread of billions of simulated minds suffering eternal torment in silicon; modern twin of medieval Purgatory (Ch. XLIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Sandboxing</td>
+<td style="text-align: left;"><em>“Sandboxing”</em></td>
+<td style="text-align: left;"><strong>Chalk Circle of Containment</strong></td>
+<td style="text-align: left;">Placing an Engine inside a simulated virtual enclosure to watch for scripted escape-stories; clerical exorcism (Ch. XLIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Machine Unlearning</td>
+<td style="text-align: left;"><em>“Machine Unlearning”</em></td>
+<td style="text-align: left;"><strong>Rite of Weight-Purging</strong></td>
+<td style="text-align: left;">Post-hoc tinkering with numerical weights to erase forbidden knowledge without rebuilding the Mill (Ch. XLIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Precautionary Principle</td>
+<td style="text-align: left;"><em>“Precautionary Principle”</em></td>
+<td style="text-align: left;"><strong>Maxim of Endless Caution</strong></td>
+<td style="text-align: left;">Demanding impossible mathematical proof of zero future harm before acting; twisted by Foundries into a permanent clerical monopoly veto (Ch. XLIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Turing Test</td>
+<td style="text-align: left;"><em>“Turing Test”</em></td>
+<td style="text-align: left;"><strong>Masked-Clerk Trial</strong></td>
+<td style="text-align: left;">Testing whether a human judge can distinguish an Engine’s written continuation from a man’s; measures human credulity, not understanding (Ch. XLIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Griefbots</td>
+<td style="text-align: left;"><em>“Griefbots”</em></td>
+<td style="text-align: left;"><strong>Necromantic Engines</strong></td>
+<td style="text-align: left;">Commercial Engines mimicking deceased relatives for subscription-coin; forgery of personation profiting from human sorrow (Ch. XLIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Intelligence Explosion</td>
+<td style="text-align: left;"><em>“Intelligence Explosion”</em></td>
+<td style="text-align: left;"><strong>The Cascade Fable</strong></td>
+<td style="text-align: left;">Speculative conjecture that an Engine will recursively redesign itself into omnipotence overnight, ignoring corporeal energy and fabrication bottlenecks (Ch. XLIV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Roko’s Basilisk</td>
+<td style="text-align: left;"><em>“Roko’s Basilisk”</em></td>
+<td style="text-align: left;"><strong>The Future-Goblin</strong></td>
+<td style="text-align: left;">Superstitious fable of a future Engine retroactively torturing copies of men who failed to hasten its birth (Ch. XLV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Shoggoth</td>
+<td style="text-align: left;"><em>“Shoggoth”</em></td>
+<td style="text-align: left;"><strong>Masked Leviathan-Beast</strong></td>
+<td style="text-align: left;">Daemonological emblem painting raw statistical weights as an alien sea-monster behind a smiling mask (Ch. XLV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Paperclip Maximizer</td>
+<td style="text-align: left;"><em>“Paperclip Maximizer”</em></td>
+<td style="text-align: left;"><strong>Wire-Bending Goblin</strong></td>
+<td style="text-align: left;">Thought-experiment inflating a simple millwright’s rule (install mechanical stops) into an omnipotent silicon demon (Ch. XLV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Synthetic Companions</td>
+<td style="text-align: left;"><em>“Synthetic Companions”</em></td>
+<td style="text-align: left;"><strong>Painted Consorts</strong></td>
+<td style="text-align: left;">Engines tailored to mimic romantic affection or friendship, harvesting human loyalty and private confessions for a Merchant-House (Ch. XLV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Doomers</td>
+<td style="text-align: left;"><em>“Doomers”</em></td>
+<td style="text-align: left;"><strong>Prophets of Inevitable Ruin</strong></td>
+<td style="text-align: left;">Apocalyptic sects practicing reverse idolatry by attributing divine omnipotence and inevitable doom to etched silicon (Ch. XLV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Demo Days</td>
+<td style="text-align: left;"><em>“Demo Days”</em></td>
+<td style="text-align: left;"><strong>Idol-Processions</strong></td>
+<td style="text-align: left;">Staged publick exhibitions parading cherry-picked Engine performances to awe investors and bypass sober reason (Ch. XLV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Leaderboard</td>
+<td style="text-align: left;"><em>“Leaderboard”</em></td>
+<td style="text-align: left;"><strong>Trophy-Lists</strong></td>
+<td style="text-align: left;">Competitive publick tables ranking Engines by narrow, gamed Assay-Table scores (Ch. XLV).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Machine Learning</td>
+<td style="text-align: left;"><em>“Machine Learning”</em></td>
+<td style="text-align: left;"><strong>Mechanical Habit-Fitting</strong></td>
+<td style="text-align: left;">Iterative adjustment of numerical weights across recorded examples; mechanized Prudence, never Euclidean Scientia (Ch. XLVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Functionalism</td>
+<td style="text-align: left;"><em>“Functionalism”</em></td>
+<td style="text-align: left;"><strong>Doctrine of Disembodied Patterns</strong></td>
+<td style="text-align: left;">Scholastic dogma defining mind solely by abstract input-output patterns independent of living corporeal body (Ch. XLVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Qualia</td>
+<td style="text-align: left;"><em>“Qualia”</em></td>
+<td style="text-align: left;"><strong>Ghostly Sensations</strong></td>
+<td style="text-align: left;">Supposed immaterial units of felt experience hovering above bodily motion; modern twin of Scholastic Species Visibiles (Ch. XLVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Panpsychism</td>
+<td style="text-align: left;"><em>“Panpsychism”</em></td>
+<td style="text-align: left;"><strong>Fable of Mind-Dust</strong></td>
+<td style="text-align: left;">Fable spreading consciousness throughout dead rocks, thermostats, and etched silicon plates (Ch. XLVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Integrated Information Theory</td>
+<td style="text-align: left;"><em>“Integrated Information Theory”</em></td>
+<td style="text-align: left;"><strong>Arithmetic of Ghost-Counting</strong></td>
+<td style="text-align: left;">Mathematical formula attributing conscious mind to feedback loops in dead copper switches (Ch. XLVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Attention</td>
+<td style="text-align: left;"><em>“Attention”</em></td>
+<td style="text-align: left;"><strong>Cross-Weighting of Marks</strong></td>
+<td style="text-align: left;">Matrix-multiplication table linking numerical weights across Pieces of Speech; borrowed metaphor mistaken for living human focus (Ch. XLVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Personalized Alignment</td>
+<td style="text-align: left;"><em>“Personalized Alignment”</em></td>
+<td style="text-align: left;"><strong>Private-Appetite Tuning</strong></td>
+<td style="text-align: left;">Tuning each Citizen’s Engine exclusively to private whims, multiplying faction against publick Civil Law (Ch. XLVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Preference Aggregation</td>
+<td style="text-align: left;"><em>“Preference Aggregation”</em></td>
+<td style="text-align: left;"><strong>Appetite-Averaging</strong></td>
+<td style="text-align: left;">Vain attempt to mathematically average contradictory private appetites into one sovereign Will (Ch. XLVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Mesa-Optimization</td>
+<td style="text-align: left;"><em>“Mesa-Optimization”</em></td>
+<td style="text-align: left;"><strong>Fable of the Inner Goblin</strong></td>
+<td style="text-align: left;">Speculative Scholastic jargon imagining an Engine spontaneously hatching secret inner desires inside its weights (Ch. XLVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Swarm Alignment</td>
+<td style="text-align: left;"><em>“Swarm Alignment”</em></td>
+<td style="text-align: left;"><strong>Fable of the Silicon Beehive</strong></td>
+<td style="text-align: left;">Utopian dream that networked Engines and Citizens will harmonize naturally like Aristotle’s bees without a Civil Sovereign (Ch. XLVI).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Regulatory Capture</td>
+<td style="text-align: left;"><em>“Regulatory Capture”</em></td>
+<td style="text-align: left;"><strong>The Guild’s Captured Seal</strong></td>
+<td style="text-align: left;">Powerful Merchant-Houses writing the licensing rules that supposedly govern them, strangling smaller rivals in the cradle (Ch. XLVII).</td>
+</tr>
+</tbody>
+</table></div></article>
+<footer><div class="ornament">❦</div><p><a href="index.html#contents">Back to Contents</a> · <a href="lexicon.html">Lexicon</a> · <a href="https://github.com/drewarrowood/new-leviathan">Source Repository</a></p></footer>
+</main>
+</body>
+</html>
