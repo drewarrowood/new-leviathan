@@ -5,6 +5,8 @@
 **Commissioned by:** Drew Arrowood (28 December 2026)  
 **Final Length:** **214,921 body words** across all 49 sections (**101.2%** of the 212,331-word 1651 *Leviathan* baseline, with all 49 individual files verified between 95.1% and 114.7% of their exact 1651 counterparts).
 
+> **Read online:** [The New Leviathan — HTML edition with Table of Contents](https://drewarrowood.github.io/new-leviathan/)
+>
 > **Read the complete book in one file:** [`NEW-LEVIATHAN.md`](NEW-LEVIATHAN.md)
 
 ---
@@ -54,3 +56,4 @@ Every page obeys two strict rules:
 - [`scripts/lint_first_use.py`](scripts/lint_first_use.py) — Whole-book first-use quotation, costume, and academic-jargon linter.
 - [`scripts/build_full_book.py`](scripts/build_full_book.py) — Rebuilds [`NEW-LEVIATHAN.md`](NEW-LEVIATHAN.md) from `text/`.
 - `text/` — Individual chapter files (`00-dedication-and-introduction.md`, `part1/`, `part2/`, `part3/`, `part4/`, `99-review-and-conclusion.md`).
+- [`scripts/build_html.py`](scripts/build_html.py) — Builds the HTML edition in [`docs/index.html`](docs/index.html), published at [GitHub Pages](https://drewarrowood.github.io/new-leviathan/).
