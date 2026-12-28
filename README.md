@@ -33,7 +33,7 @@ Every sentence obeys two strict disciplines:
 
 ---
 
-## Progress Tracker (Part I Complete — Phase 3)
+## Progress Tracker (Part II In Progress — Phase 4)
 
 | Section | 1651 Target | Written | Ratio | Status |
 | :--- | ---: | ---: | ---: | :--- |
@@ -42,8 +42,10 @@ Every sentence obeys two strict disciplines:
 | &nbsp;&nbsp;↳ Ch. I–IV | 8,050 w | 8,439 w | 104.8% | Drafted (Phase 1) |
 | &nbsp;&nbsp;↳ Ch. V–X | 15,427 w | 15,871 w | 102.9% | Drafted (Phase 2) |
 | &nbsp;&nbsp;↳ Ch. XI–XVI | 20,409 w | 21,489 w | 105.3% | Drafted (Phase 3) |
-| Part II, Chapters XVII–XXXI | 60,303 w | — | — | Planned (Next) |
+| **Part II, Chapters XVII–XXXI (In Progress)** | **60,303 w** | **17,847 w** | **29.6%** | **In Progress (Phase 4)** |
+| &nbsp;&nbsp;↳ Ch. XVII–XXI | 16,881 w | 17,847 w | 105.7% | Drafted (Phase 4) |
+| &nbsp;&nbsp;↳ Ch. XXII–XXXI | 43,422 w | — | — | Planned (Next) |
 | Part III, Chapters XXXII–XLIII | 73,646 w | — | — | Planned |
 | Part IV, Chapters XLIV–XLVII | 29,337 w | — | — | Planned |
 | A Review, and Conclusion | 3,918 w | — | — | Planned |
-| **Total Body** | **212,331 w** | **47,152 w** | **22.2%** | **Part I Complete** |
+| **Total Body** | **212,331 w** | **64,999 w** | **30.6%** | **Part II (Ch. XVII–XXI) Complete** |
