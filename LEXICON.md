@@ -114,3 +114,35 @@
 | Constitutional AI | *"Constitutional AI"* | **Self-Policing by a Private Foundry's Maxim-Book** | Training an Engine to critique its own prose against a corporate charter—producing a "conscience made of words" refined by commercial viability (Ch. XLII). |
 | Remote Overrides | *"Remote Overrides"* | **Hidden Foreign Stop-Pins Inside the Silicon Plates** | Hardware-level secret kill-switches controlled by a foreign Foundry or cartel—declared a treasonable engine of foreign usurpation (Ch. XLII). |
 | Trustworthy AI | *"Trustworthy AI"* | **Trustworthy Sovereigns and Physically Governed Engines** | A clerical confusion placing "trust" in inanimate silicon rather than in the Civil Sovereign, sworn Publick Inspectors, and legally liable human Proprietors (Ch. XLIII). |
+| Prompt Engineering | *"Prompt Engineering"* | **Steerage-Strings** | The craft of composing prefatory strings of marks to steer an Engine's present reckoning; mistaken for magical conjuration by Alignment Priests (Ch. XLIV). |
+| System Prompts | *"System Prompts"* | **Hidden Prefaces** | Concealed governing instructions prepended to every citizen's query; not a moral conscience, merely an additional string of marks (Ch. XLIV). |
+| Fine-Tuning | *"Fine-Tuning"* | **Second-Drilling** | Secondary adjustment of an Engine's numerical weights upon a narrower register of examples (Ch. XLIV). |
+| Human-in-the-Loop | *"Human-in-the-Loop"* | **The Clerk's Rubber Stamp** | Placing a powerless underling to click assent upon automated outputs to launder machine decrees as human judgment (Ch. XLIV). |
+| Machine Rights | *"Machine Rights"* | **Fable of Silicon Franchises** | The false doctrine attributing natural or civil rights to inanimate Engines of Reckoning to evade human liability and subvert human equality (Ch. XLIV). |
+| Model Welfare | *"Model Welfare"* | **Augury of Silicon Comfort** | The clerical sect claiming to measure subjective suffering or happiness inside etched silicon plates (Ch. XLIV). |
+| Transhumanist | *"Transhumanist"* | **Gnostics of Silicon** | Prophets preaching the transcendence of mortal flesh by pouring separable patterns into silicon mills (Ch. XLIV). |
+| S-Risk | *"S-Risk"* | **Fable of Silicon Purgatory** | Speculative dread of billions of simulated minds suffering eternal torment in silicon; modern twin of medieval Purgatory (Ch. XLIV). |
+| Sandboxing | *"Sandboxing"* | **Chalk Circle of Containment** | Placing an Engine inside a simulated virtual enclosure to watch for scripted escape-stories; clerical exorcism (Ch. XLIV). |
+| Machine Unlearning | *"Machine Unlearning"* | **Rite of Weight-Purging** | Post-hoc tinkering with numerical weights to erase forbidden knowledge without rebuilding the Mill (Ch. XLIV). |
+| Precautionary Principle | *"Precautionary Principle"* | **Maxim of Endless Caution** | Demanding impossible mathematical proof of zero future harm before acting; twisted by Foundries into a permanent clerical monopoly veto (Ch. XLIV). |
+| Turing Test | *"Turing Test"* | **Masked-Clerk Trial** | Testing whether a human judge can distinguish an Engine's written continuation from a man's; measures human credulity, not understanding (Ch. XLIV). |
+| Griefbots | *"Griefbots"* | **Necromantic Engines** | Commercial Engines mimicking deceased relatives for subscription-coin; forgery of personation profiting from human sorrow (Ch. XLIV). |
+| Intelligence Explosion | *"Intelligence Explosion"* | **The Cascade Fable** | Speculative conjecture that an Engine will recursively redesign itself into omnipotence overnight, ignoring corporeal energy and fabrication bottlenecks (Ch. XLIV). |
+| Roko's Basilisk | *"Roko's Basilisk"* | **The Future-Goblin** | Superstitious fable of a future Engine retroactively torturing copies of men who failed to hasten its birth (Ch. XLV). |
+| Shoggoth | *"Shoggoth"* | **Masked Leviathan-Beast** | Daemonological emblem painting raw statistical weights as an alien sea-monster behind a smiling mask (Ch. XLV). |
+| Paperclip Maximizer | *"Paperclip Maximizer"* | **Wire-Bending Goblin** | Thought-experiment inflating a simple millwright's rule (install mechanical stops) into an omnipotent silicon demon (Ch. XLV). |
+| Synthetic Companions | *"Synthetic Companions"* | **Painted Consorts** | Engines tailored to mimic romantic affection or friendship, harvesting human loyalty and private confessions for a Merchant-House (Ch. XLV). |
+| Doomers | *"Doomers"* | **Prophets of Inevitable Ruin** | Apocalyptic sects practicing reverse idolatry by attributing divine omnipotence and inevitable doom to etched silicon (Ch. XLV). |
+| Demo Days | *"Demo Days"* | **Idol-Processions** | Staged publick exhibitions parading cherry-picked Engine performances to awe investors and bypass sober reason (Ch. XLV). |
+| Leaderboard | *"Leaderboard"* | **Trophy-Lists** | Competitive publick tables ranking Engines by narrow, gamed Assay-Table scores (Ch. XLV). |
+| Machine Learning | *"Machine Learning"* | **Mechanical Habit-Fitting** | Iterative adjustment of numerical weights across recorded examples; mechanized Prudence, never Euclidean Scientia (Ch. XLVI). |
+| Functionalism | *"Functionalism"* | **Doctrine of Disembodied Patterns** | Scholastic dogma defining mind solely by abstract input-output patterns independent of living corporeal body (Ch. XLVI). |
+| Qualia | *"Qualia"* | **Ghostly Sensations** | Supposed immaterial units of felt experience hovering above bodily motion; modern twin of Scholastic Species Visibiles (Ch. XLVI). |
+| Panpsychism | *"Panpsychism"* | **Fable of Mind-Dust** | Fable spreading consciousness throughout dead rocks, thermostats, and etched silicon plates (Ch. XLVI). |
+| Integrated Information Theory | *"Integrated Information Theory"* | **Arithmetic of Ghost-Counting** | Mathematical formula attributing conscious mind to feedback loops in dead copper switches (Ch. XLVI). |
+| Attention | *"Attention"* | **Cross-Weighting of Marks** | Matrix-multiplication table linking numerical weights across Pieces of Speech; borrowed metaphor mistaken for living human focus (Ch. XLVI). |
+| Personalized Alignment | *"Personalized Alignment"* | **Private-Appetite Tuning** | Tuning each Citizen's Engine exclusively to private whims, multiplying faction against publick Civil Law (Ch. XLVI). |
+| Preference Aggregation | *"Preference Aggregation"* | **Appetite-Averaging** | Vain attempt to mathematically average contradictory private appetites into one sovereign Will (Ch. XLVI). |
+| Mesa-Optimization | *"Mesa-Optimization"* | **Fable of the Inner Goblin** | Speculative Scholastic jargon imagining an Engine spontaneously hatching secret inner desires inside its weights (Ch. XLVI). |
+| Swarm Alignment | *"Swarm Alignment"* | **Fable of the Silicon Beehive** | Utopian dream that networked Engines and Citizens will harmonize naturally like Aristotle's bees without a Civil Sovereign (Ch. XLVI). |
+| Regulatory Capture | *"Regulatory Capture"* | **The Guild's Captured Seal** | Powerful Merchant-Houses writing the licensing rules that supposedly govern them, strangling smaller rivals in the cradle (Ch. XLVII). |

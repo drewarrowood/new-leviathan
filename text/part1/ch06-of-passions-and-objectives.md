@@ -74,7 +74,7 @@ Grief for the calamity of another is **PITY**, or **COMPASSION**, arising from t
 
 Grief for the success of a competitor in wealth, honour, or other good, joined with endeavour to equal or exceed him, is **EMULATION**; joined with endeavour to supplant or hinder him, **ENVY**.
 
-### Deliberation, the Will, and the Off-Switch
+### Deliberation, the Will, and the *"Off-Switch"*
 
 When Appetites and Aversions, Hopes and Fears concerning one and the same thing arise alternately in the mind, and divers good and evil consequences come successively into our thoughts, the whole sum continued till the thing be either done or thought impossible is **DELIBERATION**. Of things past there is no Deliberation, nor of things known impossible; and it is called *Deliberation* because it is a putting an end to the **Liberty** we had of doing or omitting. Beasts also have this alternate succession, and therefore deliberate.
 
